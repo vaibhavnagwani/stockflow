@@ -1,0 +1,3 @@
+ALTER TABLE category RENAME TO item_category;
+ALTER TABLE item_category RENAME CONSTRAINT uk_category_business_name TO uk_item_category_name_business;
+ALTER INDEX idx_category_business_id RENAME TO idx_item_category_business_id;
